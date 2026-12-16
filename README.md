@@ -7,6 +7,7 @@ Sou estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor front-en
 | Data | Plataforma | Sala | Tema | Documentação |
 |---|---|---|---|---|
 | 14/12/2026 | TryHackMe | Overheard at Breakfast | OSINT, hash, Base64 | [Ver relatório](tryhackme/overheard-at-breakfast/README.md) |
+| 15/12/2026 | TryHackMe | Fake Bank | Web Exploitation, enumeração de diretórios | [Ver relatório](tryhackme/fake-bank/README.md) |
 
 ## Próximos passos
 
